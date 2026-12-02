@@ -10,5 +10,5 @@ Sou uma pessoa criativa, determinada e empática, com ótimo domínio da escrita
 
 ⚡ Fun Fact: Fora do trabalho, gosto de jogar (atualmente viciada em Pokémon TCGP e Vampire Survivors), maratonar séries e animes, e ler bons livros de fantasia (a propósito, sou da Lufa-Lufa 💛). Também colaboro no maior fã-site da banda canadense Simple Plan (simpleplan.com.br) desde 2012, onde cuido da publicação de notícias e das redes sociais e crio conteúdos para os fãs junto da designer da equipe.
 
-📫 How to reach me: marcela.pilastro@gmail.com || <a href="https://www.linkedin.com/in/marcela-pilastro/" target="_blank">LinkedIn</a>.  
+📫 Contato: marcela.pilastro@gmail.com || <a href="https://www.linkedin.com/in/marcela-pilastro/" target="_blank">LinkedIn</a>.  
 💻 Outros portfólios: <a href="https://www.behance.net/marcelinhap" target="_blank">Behance</a>.
